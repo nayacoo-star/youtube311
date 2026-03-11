@@ -1,0 +1,5 @@
+{
+  "name": "대본 구조 복제기",
+  "description": "기존 대본의 구조와 톤앤매너를 분석하여, 새로운 주제로 완벽하게 복제된 대본을 생성해주는 AI 도구입니다.",
+  "requestFramePermissions": []
+}
